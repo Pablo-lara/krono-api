@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>krono. — Adapte seu Currículo para Cada Vaga</title>
+    <style>
+      :root {
+        --bg: #0b0d14;
+        --card: #131724;
+        --border: #23293d;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --primary: #6366f1;
+        --primary-hover: #4f46e5;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        font-family:
+          Inter,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background: radial-gradient(circle at top, #171c31 0%, var(--bg) 55%);
+        color: var(--text);
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 16px 40px;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: 680px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .brand-wordmark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 34px;
+      }
+
+      .wordmark-text {
+        font-size: clamp(1.7rem, 4.5vw, 1.95rem);
+        font-weight: 700;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        color: var(--text);
+      }
+
+      .wordmark-dot {
+        color: #818cf8;
+      }
+
+      h1 {
+        font-size: clamp(1.65rem, 6.2vw, 2.85rem);
+        line-height: 1.16;
+        letter-spacing: -0.025em;
+        margin-bottom: 14px;
+        overflow-wrap: break-word;
+      }
+
+      .sub {
+        color: var(--muted);
+        font-size: clamp(0.96rem, 3.8vw, 1.05rem);
+        max-width: 540px;
+        margin: 0 auto 24px;
+      }
+
+      .cta-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn-main {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--primary);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 14px 24px;
+        border-radius: 10px;
+        min-height: 48px;
+        transition:
+          background 0.2s,
+          transform 0.15s;
+        touch-action: manipulation;
+      }
+
+      .btn-main:hover {
+        background: var(--primary-hover);
+      }
+
+      .btn-main:active {
+        transform: scale(0.99);
+      }
+
+      .btn-main:focus-visible {
+        outline: 2px solid #a5b4fc;
+        outline-offset: 3px;
+      }
+
+      .cta-helper {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      .compare {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 32px;
+        text-align: left;
+      }
+
+      .box {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+        min-width: 0;
+      }
+
+      .box h2 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+      }
+
+      .box ul {
+        list-style: none;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .box li {
+        margin-bottom: 8px;
+      }
+
+      .box li:last-child {
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 560px) {
+        body {
+          justify-content: flex-start;
+          padding: 18px 16px 36px;
+        }
+
+        .brand-wordmark {
+          margin-bottom: 28px;
+        }
+
+        .btn-main {
+          width: 100%;
+          max-width: 420px;
+        }
+
+        .compare {
+          grid-template-columns: 1fr;
+          gap: 12px;
+          margin-top: 24px;
+        }
+
+        .box {
+          padding: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="brand-wordmark" aria-label="krono.">
+        <span class="wordmark-text"
+          >krono<span class="wordmark-dot">.</span></span
+        >
+      </header>
+
+      <h1>Pare de enviar o mesmo currículo genérico para todas as vagas</h1>
+      <p class="sub">
+        Veja o que está faltando no seu currículo em relação à vaga desejada e
+        gere uma versão alinhada com o que os recrutadores buscam.
+      </p>
+
+      <div class="cta-group">
+        <a
+          href="https://forms.gle/N94ry87qW5ieCgT79"
+          class="btn-main"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Entrar na lista de acesso antecipado</a
+        >
+        <span class="cta-helper"
+          >Leva menos de 30 segundos • Avisaremos por e-mail</span
+        >
+      </div>
+
+      <section class="compare" id="como-funciona">
+        <div class="box">
+          <h2>Sem ajuste por vaga</h2>
+          <ul>
+            <li>• Termos genéricos que não batem com a vaga</li>
+            <li>• Responsabilidades vagas sem contexto</li>
+            <li>• Baixa resposta em candidaturas online</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h2>Com análise direcionada</h2>
+          <ul>
+            <li>• Lacunas críticas apontadas com clareza</li>
+            <li>• Pontos fortes alinhados ao cargo</li>
+            <li>• Currículo pronto para revisar e enviar</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
